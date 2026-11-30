@@ -126,7 +126,7 @@ Authentication, trust centre, and vulnerability disclosure.
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://frameo.ai/)
-- [Documentation](https://dev.frameo.ai/)
+- [Documentation](https://frameo.ai/user-guide)
 - [API reference](https://api.frameo.ai/docs/)
 - [Pricing](https://frameo.ai/pricing/)
 - [Support](https://frameo.ai/support)
