@@ -64,9 +64,9 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Frameo AI provides AI-powered video production tools that let users create films, ads, and social videos using AI agents. The platform enables development of characters, scenes, voice, and effects within a unified workspace, turning ideas into polished video content for creators and teams.
+Frameo (frameo.ai, a Dashverse company; its site now announces "Frameo is now Manto") provides AI-powered video production tools that let users create films, ads, micro-dramas and social videos with AI agents, developing characters, scenes, voice and effects in one workspace. It offers a public REST API at api.frameo.ai for models, generations, uploads, webhooks and account balance, a user guide at frameo.ai/user-guide, and a Frameo MCP preview that connects Claude, ChatGPT and Cursor to its media tools.
 
-**Areas:** AI · Video · Production · Platform · Creative
+**Areas:** Artificial Intelligence · Video · Production · Platform · Creative
 
 ## Frameo on APIs.io
 
@@ -74,12 +74,12 @@ Everything profiled for Frameo is published on APIs.io rather than in this repos
 
 ### APIs (6)
 
-- [Frameo Account API](https://apis.io/apis/frameo-ai/frameo-ai-account-api/) — The Account API from Frameo — 2 operation(s) for account.
-- [Frameo Events API](https://apis.io/apis/frameo-ai/frameo-ai-events-api/) — The Events API from Frameo — 2 operation(s) for events.
-- [Frameo Generations API](https://apis.io/apis/frameo-ai/frameo-ai-generations-api/) — The Generations API from Frameo — 3 operation(s) for generations.
-- [Frameo Models API](https://apis.io/apis/frameo-ai/frameo-ai-models-api/) — The Models API from Frameo — 2 operation(s) for models.
-- [Frameo Uploads API](https://apis.io/apis/frameo-ai/frameo-ai-uploads-api/) — The Uploads API from Frameo — 1 operation(s) for uploads.
-- [Frameo Webhooks API](https://apis.io/apis/frameo-ai/frameo-ai-webhooks-api/) — The Webhooks API from Frameo — 4 operation(s) for webhooks.
+- [Frameo Account API](https://apis.io/apis/frameo-ai/frameo-ai-account-api/) — The Account API from Frameo, for retrieving the authenticated key identity and credit balance.
+- [Frameo Events API](https://apis.io/apis/frameo-ai/frameo-ai-events-api/) — The Events API from Frameo, for reading generation events.
+- [Frameo Generations API](https://apis.io/apis/frameo-ai/frameo-ai-generations-api/) — The Generations API from Frameo, for creating and retrieving media generations.
+- [Frameo Models API](https://apis.io/apis/frameo-ai/frameo-ai-models-api/) — The Models API from Frameo, for listing available generation models.
+- [Frameo Uploads API](https://apis.io/apis/frameo-ai/frameo-ai-uploads-api/) — The Uploads API from Frameo, for uploading reference media for generations.
+- [Frameo Webhooks API](https://apis.io/apis/frameo-ai/frameo-ai-webhooks-api/) — The Webhooks API from Frameo, for managing webhook endpoints for generation events.
 
 ### Published properties
 
@@ -91,14 +91,19 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Frameo Agentic Access](https://apis.io/agentic-access/frameo-ai/frameo-ai-agentic-access/)
 
-#### JSON Schema (6)
+#### JSON Schema (11)
 
 The data models the API reads and writes.
 
+- [Balance](https://apis.io/schemas/frameo-ai/frameo-ai-balance/)
 - [CreateGeneration](https://apis.io/schemas/frameo-ai/frameo-ai-create-generation/)
+- [CreateUpload](https://apis.io/schemas/frameo-ai/frameo-ai-create-upload/)
 - [CreatedGeneration](https://apis.io/schemas/frameo-ai/frameo-ai-created-generation/)
 - [Generation](https://apis.io/schemas/frameo-ai/frameo-ai-generation/)
 - [GenerationInput](https://apis.io/schemas/frameo-ai/frameo-ai-generation-input/)
+- [KeyIdentity](https://apis.io/schemas/frameo-ai/frameo-ai-key-identity/)
+- [ModelList](https://apis.io/schemas/frameo-ai/frameo-ai-model-list/)
+- [Upload](https://apis.io/schemas/frameo-ai/frameo-ai-upload/)
 - [WebhookEndpoint](https://apis.io/schemas/frameo-ai/frameo-ai-webhook-endpoint/)
 - [WebhookEndpointWithSecret](https://apis.io/schemas/frameo-ai/frameo-ai-webhook-endpoint-with-secret/)
 
@@ -126,42 +131,41 @@ Authentication, trust centre, and vulnerability disclosure.
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://frameo.ai/)
-- [Documentation](https://dev.frameo.ai/)
+- [Documentation](https://frameo.ai/user-guide)
 - [API reference](https://api.frameo.ai/docs/)
-- [Pricing](https://frameo.ai/pricing/)
+- [Pricing](https://frameo.ai/pricing)
 - [Support](https://frameo.ai/support)
-- [Blog](https://frameo.ai/blog/)
 - [Terms of service](https://frameo.ai/terms-and-conditions)
 - [Privacy policy](https://frameo.ai/privacy-policy)
 
 ## API Evangelist rating
 
-**Kin Score 46.8** — developing · rubric 0.27.0 · scored 2026-11-09
+**Kin Score 40.1** — developing · rubric 0.30.0 · scored 2026-12-03
 
 | Facet | Score |
 |---|---|
-| Discoverability | 67.9 |
-| Contract quality | 58.6 |
-| Contract governance | 79.1 |
+| Discoverability | 75.0 |
+| Contract quality | 72.7 |
+| Contract governance | 22.0 |
 | Operational transparency | 0.0 |
-| Developer ergonomics | 42.1 |
-| Access clarity | 31.6 |
+| Developer ergonomics | 35.1 |
+| Access clarity | 25.5 |
 
-**Agent readiness 42.1** — agent-native
+**Agent readiness 34.2** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
-| Agentic Access | unknown |
+| Agentic Access | derived (partial credit) |
 | Reversibility Documented | — |
-| MCP Server | documented (partial credit) |
+| MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | verified |
 | Error Semantics | verified |
-| OpenAPI Examples | — |
+| OpenAPI Examples | partial |
 | Rate Limit Signal | — |
 | Event Surface Described | — |
-| Agent Skills | unknown |
+| Agent Skills | derived (partial credit) |
 | Well Known Catalog | — |
 | Consent Identity | — |
 | Agent Card | — |
@@ -173,8 +177,12 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Pagination Ratio | partial |
 | Operation Distinctiveness | distinct |
 | MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 22.7** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 17.3** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/frameo-ai/](https://apis.io/providers/frameo-ai/).
 
